@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FarOs Player İndir</title>
+<meta name="description" content="FarOs Player: Android Auto'da TV, YouTube, müzik, radyo ve IPTV.">
+<style>
+  :root{
+    --bg:#16171C; --bg2:#262830; --card:#ffffff14; --line:#ffffff26;
+    --text:#f4f0ff; --muted:#c9b9a6; --accent:#F26A12; --accent2:#FF9A3C;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--text);
+    background:var(--bg) radial-gradient(1200px 600px at 50% -10%,var(--bg2),var(--bg)) no-repeat;
+    min-height:100vh;
+  }
+  main{max-width:640px;margin:0 auto;padding:40px 16px 56px}
+  .logo{
+    width:84px;height:84px;margin:0 auto 18px;border-radius:22px;background:var(--accent);
+    display:grid;place-items:center;box-shadow:0 12px 32px #f26a1255;
+  }
+  h1{font-size:30px;line-height:1.15;margin:0 0 8px;text-align:center}
+  .sub{margin:0 auto 28px;text-align:center;color:var(--muted);max-width:30em}
+  .btn{
+    display:block;text-align:center;text-decoration:none;color:#fff;font-weight:700;font-size:18px;
+    padding:18px 20px;border-radius:16px;background:linear-gradient(180deg,var(--accent2),var(--accent));
+    box-shadow:0 10px 28px #f26a1266;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn.off{background:#ffffff1f;box-shadow:none;color:var(--muted);pointer-events:none}
+  .gate{display:grid;gap:10px;margin:0 0 14px}
+  .step{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .step .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-weight:700}
+  .step .t{flex:1}
+  .step .t small{display:block;color:var(--muted);font-size:13px}
+  .step .s{flex:none;font-size:13px;color:var(--muted);min-width:3.5em;text-align:right}
+  .step.done{border-color:#4cd98a88}
+  .step.done .n{background:#2fbf71}
+  .step.done .s{color:#7ff0b0}
+  .meta{text-align:center;color:var(--muted);font-size:14px;margin:12px 0 0;min-height:1.4em}
+  h2{font-size:18px;margin:36px 0 12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 18px}
+  ol{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol li{counter-increment:s;display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+  ol li:last-child{border-bottom:0}
+  ol li::before{
+    content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;
+    background:var(--accent);display:grid;place-items:center;font-weight:700;font-size:14px;margin-top:1px;
+  }
+  .feat{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .feat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+  .note{font-size:14px;color:var(--muted);margin-top:14px}
+  .warn{margin:0 0 16px;padding:12px 14px;border-radius:14px;background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.45);color:#fde68a;font-size:14px;line-height:1.45}
+  a{color:#ffb4ae}
+  footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px}
+  @media (max-width:420px){.feat{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <img src="logo.png" alt="FarOs" width="96" height="96" style="display:block;margin:0 auto 18px">
+  <h1>FarOs Player</h1>
+  <p class="sub">Android Auto'da canlı TV, filmler, YouTube, müzik, radyo ve IPTV. Tek dokunuşla kurulur.</p>
+
+  <a class="btn" id="dl" href="https://github.com/erennynn/faros/releases/latest/download/FarOs-Kurulum.apk">⬇ FarOs Kurulum’u indir</a>
+  <p class="meta" id="meta"></p>
+
+  <h2>Nasıl kurulur?</h2>
+  <div class="card">
+    <ol>
+      <li><span>İndirme düğmesine basın ve <b>FarOs Kurulum</b> dosyasını indirin. Tarayıcı uyarı verirse "Yine de indir"i seçin.</span></li>
+      <li><span>İndirilen dosyayı açın. Telefon izin isterse <b>bu kaynaktan yüklemeye izin verin</b>.</span></li>
+      <li><span>FarOs Kurulum açılınca <b>YÜKLE</b>'ye dokunun.</span></li>
+      <li><span>Uygulama Android Auto'da görünmezse, Kurulum'un içindeki <b>3. adımdaki</b> ayarı yapın.</span></li>
+    </ol>
+  </div>
+  <p class="note">FarOs Kurulum telefonda <b>kalmalı</b>. Güncellemeler uygulamanın içinden gelir ve bildirimle haber verilir.</p>
+
+  <h2>Neler var?</h2>
+  <div class="feat">
+    <div>📺 Canlı TV</div>
+    <div>🎬 Filmler</div>
+    <div>▶️ YouTube</div>
+    <div>🎵 Müzik</div>
+    <div>📻 126 radyo</div>
+    <div>🔗 IPTV (M3U, Xtream)</div>
+  </div>
+
+  <footer>
+    <a id="all" href="https://github.com/erennynn/faros/releases">Tüm sürümler</a>
+  </footer>
+</main>
+<script>
+(function(){
+  var meta=document.getElementById('meta'), dl=document.getElementById('dl');
+  fetch('https://api.github.com/repos/erennynn/faros/releases/latest')
+    .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+    .then(function(j){
+      var n=(j.tag_name||'').replace(/[^0-9]/g,'');
+      var d=j.published_at?new Date(j.published_at).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'}):'';
+      meta.textContent='Son sürüm: 1.0.'+n+(d?' · '+d:'');
+      var a=(j.assets||[]).filter(function(x){return x.name==='FarOs-Kurulum.apk';})[0];
+      if(a) dl.href=a.browser_download_url;
+    })
+    .catch(function(){ meta.textContent=''; });
+})();
+</script>
+</body>
+</html>
